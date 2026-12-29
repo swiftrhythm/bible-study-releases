@@ -56,7 +56,7 @@ converted data is not committed.
   (https://github.com/openbibleinfo/Bible-Geocoding-Data), **CC BY 4.0**. Changes made: only one position is kept for each place,
   the numbers that tell same-named places apart were removed, places without a usable position or with a position taken from
   OpenStreetMap were left out, and the data was compacted.
-- **Coastlines, lakes and rivers**: **Natural Earth** 1:10m (https://www.naturalearthdata.com/), public domain. Clipped to the Bible
+- **Coastlines, lakes and rivers**, and today's borders, country names and cities: **Natural Earth** 1:10m and 1:50m (https://www.naturalearthdata.com/), public domain. Clipped to the Bible
   lands and simplified.
 
 ## Natural voices (downloaded on request, not bundled)
