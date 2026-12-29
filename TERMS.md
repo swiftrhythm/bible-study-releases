@@ -1,6 +1,6 @@
 # Terms of use
 
-Last updated: 2026-12-13. Applies to the Bible Study app for Windows, Android and the web ("the app"), made by swiftrhythm ("the developer"). By installing or using the app you agree to these terms. If you do not agree, do not use it.
+Last updated: 2026-12-28. Applies to the Bible Study app for Windows, Android and the web ("the app"), made by swiftrhythm ("the developer"). By installing or using the app you agree to these terms. If you do not agree, do not use it.
 
 ## 1. What the app is
 A Bible reading and study tool. It is beta software: it can contain mistakes, lose data, or stop working. It is provided for personal, non-commercial use.
@@ -27,7 +27,7 @@ Do not use the app to break the law, to attack or overload services it connects 
 The app's own code, design and name belong to the developer, who keeps all rights not granted here. You get a personal, non-exclusive, non-transferable permission to install and use the app. Third-party material stays with its owners.
 
 ## 9. Online features and updates
-Some features contact other services only when you use them (dictionary lookups, "Search online", sharing links, voice downloads) or, if you leave it on, to check for new versions. Those services have their own terms and privacy practices, which the developer does not control. An update is only installed when you ask for it (Android) or when you accept it (Windows). The developer may stop providing updates or the app at any time.
+Some features contact other services only when you use them (dictionary lookups, "Search online", sharing links, voice downloads) or, if you leave it on, to check for new versions (the Google Play version is updated by Google Play instead). Those services have their own terms and privacy practices, which the developer does not control. An update is only installed when you ask for it (Android) or when you accept it (Windows). The developer may stop providing updates or the app at any time.
 
 ## 10. Changes and ending
 The terms may change; the current version is in the app (Settings, About) and in the project. Continuing to use the app after a change means you accept it. You can stop at any time by uninstalling the app. The developer may end your permission if you break these terms.
