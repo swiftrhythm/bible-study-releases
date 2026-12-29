@@ -1,6 +1,6 @@
 # Privacy notice
 
-Last updated: 2026-12-13.
+Last updated: 2026-12-28.
 
 **Short version:** the app has no accounts, no ads, no analytics and no tracking. The developer collects nothing about you.
 
@@ -9,7 +9,7 @@ Your notes, bookmarks, highlights, reading plans, memorized verses, history and 
 
 ## When the app connects to the internet
 Only in these cases, and never in the background except the optional update check:
-- **Update check** (can be switched off in Settings): asks GitHub (github.com, where the releases are published) for the list of releases. GitHub sees your IP address and the usual details of any web request. The app sends no account, name or note content.
+- **Update check** (not in the Google Play version, which Google Play updates; can be switched off in Settings): asks GitHub (github.com, where the releases are published) for the list of releases. GitHub sees your IP address and the usual details of any web request. The app sends no account, name or note content.
 - **Definition** in the word menu: sends the one word you selected to dictionaryapi.dev (English) or en.wiktionary.org (Spanish). The panel says so before it asks.
 - **Search online**: opens DuckDuckGo in your browser with the words you selected.
 - **Sharing**: opens the app you choose (WhatsApp, Telegram, Facebook, X, email, the system share sheet) with the verse text and, if you leave it on, a link to Bible Gateway.
@@ -25,7 +25,7 @@ Nothing. There is no server run by the developer, no crash reporting and no usag
 The app is not aimed at children and collects no personal information from anyone.
 
 ## Your control
-Delete your data by clearing the app's data (Android settings), uninstalling it, or using Settings, Reset. Turn off the update check in Settings, Updates.
+Delete your data by clearing the app's data (Android settings), uninstalling it, or using Settings, Reset. Where the app has an update check, turn it off in Settings, Updates.
 
 ## Changes
 If this changes, the new version appears in the app (Settings, About) and in the project, with a new date. Questions: https://github.com/swiftrhythm/bible-study-releases/issues.
